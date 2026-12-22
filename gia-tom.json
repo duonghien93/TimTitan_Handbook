@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "note": "Giá tôm nguyên liệu tại ao, đ/kg. Toàn quốc: Tép Bạc tổng hợp báo giá hằng ngày. Giá tỉnh: lấy từ báo chí khi có tin mới.",
   "history": [
     {
@@ -483,16 +483,43 @@
         "the90": "2026-11-30",
         "su20": "2026-10-05"
       }
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Tép Bạc – Giá tôm hôm nay",
+      "url": "https://tepbac.com/gia-thuy-san/gia/tom",
+      "the": {
+        "20": 245000,
+        "30": 190000,
+        "40": 155000,
+        "50": 145000,
+        "60": 135000,
+        "70": 120000,
+        "80": 118000,
+        "90": 104000,
+        "100": 95000
+      },
+      "su": {
+        "20": 200000,
+        "30": 300000,
+        "40": 260000
+      },
+      "itemDate": {
+        "the90": "2026-11-30",
+        "su20": "2026-10-05",
+        "su30": "2026-12-19",
+        "su40": "2026-12-19"
+      }
     }
   ],
   "provinces": {
     "Cà Mau": {
-      "date": "2026-12-18",
-      "dateLabel": "18/12/2026 (size 70, 100 và tôm sú: 01/12/2026)",
+      "date": "2026-12-22",
+      "dateLabel": "22/12/2026 (size 70, 100 và tôm sú: 01/12/2026)",
       "source": "Tép Bạc – Giá tôm Cà Mau",
       "url": "https://tepbac.com/gia-thuy-san/gia/tom?location_id=3291",
       "the": {
-        "20": 250000,
+        "20": 200000,
         "30": 170000,
         "40": 140000,
         "50": 130000,
